@@ -1209,7 +1209,7 @@ properties:
     default: 1
   unk_ds3_f2_28:
     field: int
-  unk_sdt_f2_29:
+  unk_ds3_f2_29:
     field: float
   shadowDarkness:
     field: float
@@ -1235,11 +1235,11 @@ properties:
       en-US: |
         Unknown boolean.
 
-        Like in most other actions with this field, when enabled, it may stop {@link unk_sdt_f2_29} from doing whatever it is doing, but that field may also not work exactly the same in this action, so it's tricky to confirm. It can also cause some ugly "outline" effects on things seen through particles, and it may also fix an issue where some other particles can be seen through particles emitted by this action.
+        Like in most other actions with this field, when enabled, it may stop {@link unk_ds3_f2_29} from doing whatever it is doing, but that field may also not work exactly the same in this action, so it's tricky to confirm. It can also cause some ugly "outline" effects on things seen through particles, and it may also fix an issue where some other particles can be seen through particles emitted by this action.
       zh-CN: |
         未知布尔值。
 
-        与大多数其他具有此字段的动作一样，启用时，它可能会停止 {@link unk_sdt_f2_29} 的作用，但该字段在此动作中的工作方式可能也不完全相同，因此难以确认。它也可能会对透过粒子看到的内容产生一些难看的“轮廓”效果，并且它可能还修复了某些其他粒子可以透过此动作发射的粒子看到的问题。
+        与大多数其他具有此字段的动作一样，启用时，它可能会停止 {@link unk_ds3_f2_29} 的作用，但该字段在此动作中的工作方式可能也不完全相同，因此难以确认。它也可能会对透过粒子看到的内容产生一些难看的“轮廓”效果，并且它可能还修复了某些其他粒子可以透过此动作发射的粒子看到的问题。
   specular:
     field: int
     resource: texture
@@ -1481,7 +1481,7 @@ games:
       - unkDepthBlend2
       - unk_ds3_f2_27
       - unk_ds3_f2_28
-      - unk_ds3_f2_28
+      - unk_ds3_f2_29
     properties1:
       - particleFollowFactor
       - unk_ds3_p1_1
@@ -1711,7 +1711,7 @@ games:
       - unkDepthBlend2
       - unk_ds3_f2_27
       - unk_ds3_f2_28
-      - unk_sdt_f2_29
+      - unk_ds3_f2_29
       - shadowDarkness
       - unkHideIndoors
       - unk_sdt_f2_32
@@ -1923,7 +1923,7 @@ games:
       - unkDepthBlend2
       - unk_ds3_f2_27
       - unk_ds3_f2_28
-      - unk_sdt_f2_29
+      - unk_ds3_f2_29
       - shadowDarkness
       - unkHideIndoors
       - unk_sdt_f2_32
